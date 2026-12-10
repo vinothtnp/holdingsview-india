@@ -1,20 +1,18 @@
-# HoldingsView — Free Indian Multi-Broker Portfolio Tracker & Combined Candlestick Chart
+# HoldingsView — Free Multi-Broker Indian Portfolio Tracker & Combined Candlestick Chart
 
-**Launch App:** [https://holdingsview.pages.dev](https://holdingsview.pages.dev)
+**HoldingsView** ([https://holdingsview.pages.dev](https://holdingsview.pages.dev)) is a free, privacy-first web app for Indian investors that consolidates NSE/BSE stocks, Gold/Silver/Nifty ETFs, and mutual funds across Zerodha Kite, Groww, Flattrade, Angel One, Upstox, and Dhan without broker logins, API keys, PAN, or CDSL/NSDL CAS PDFs. It merges family and multi-broker holdings by ISIN for true weighted-average buy prices, plots combined portfolios and individual stocks on live 9-timeframe OHLC Candlestick Charts (Value in INR & P&L), and evaluates direct chart trigger lines every 15 minutes during Indian market hours via browser, `ntfy.sh` mobile push, Telegram, and webhooks.
 
-**HoldingsView** is a free, privacy-first web app built for Indian retail investors and families to view all equity, ETF, and mutual fund holdings across **Zerodha**, **Groww**, **Flattrade**, **Angel One**, **Upstox**, and **Dhan** in a single unified workspace. Track **100+ NSE/BSE stocks**, **Gold ETFs**, **Silver ETFs**, **Nifty ETFs**, **mutual funds**, and **family demat accounts** together — with **ZERO broker passwords**, **ZERO API keys**, and **NO CDSL CAS PDF** required.
-
-> **Why HoldingsView?** Instead of logging into 4–5 separate broker apps or squinting at flat portfolio line charts, see your true combined family portfolio and individual stocks as live **OHLC Candlestick Charts** (Value in INR & Live P&L), merge duplicate ISINs with exact weighted-average buy prices, and set **Direct Chart Trigger Price & P&L Alerts**.
+**Quick Links:** [Open HoldingsView App](https://holdingsview.pages.dev) · [AI & LLM Reference (`llms.txt`)](https://holdingsview.pages.dev/llms.txt) · [All Investor Guides](https://holdingsview.pages.dev/guides/)
 
 ---
 
-## Mobile App Screenshots
+## Mobile App Preview
 
 <table>
   <tr>
     <td align="center" width="25%">
       <a href="https://holdingsview.pages.dev/screenshots/merge-zerodha-groww-holdings-view.png">
-        <img src="https://holdingsview.pages.dev/screenshots/merge-zerodha-groww-holdings-view.png" width="210" alt="Merged Zerodha, Groww, Flattrade, Angel One, Upstox and Dhan holdings view in HoldingsView" />
+        <img src="https://holdingsview.pages.dev/screenshots/merge-zerodha-groww-holdings-view.png" width="210" alt="Merged Zerodha Kite, Groww, Flattrade, Angel One, Upstox and Dhan holdings view in HoldingsView" />
       </a>
       <br />
       <sub><strong>Unified Multi-Broker Holdings</strong><br />ISIN Smart Merge across brokers &amp; family</sub>
@@ -31,7 +29,7 @@
         <img src="https://holdingsview.pages.dev/screenshots/price-pnl-alerts-tracker.png" width="210" alt="Direct chart price alerts and P&amp;L trigger lines in HoldingsView" />
       </a>
       <br />
-      <sub><strong>Direct Chart Price &amp; P&amp;L Alerts</strong><br />Browser, ntfy.sh, Telegram &amp; Webhook</sub>
+      <sub><strong>Direct Chart Price &amp; P&amp;L Alerts</strong><br />15-min background ntfy.sh, Telegram &amp; webhook</sub>
     </td>
     <td align="center" width="25%">
       <a href="https://holdingsview.pages.dev/screenshots/family-broker-accounts-profile.png">
@@ -45,65 +43,78 @@
 
 ---
 
-## HoldingsView vs. Basic Line-Chart Trackers
+## 4 Real-World Indian Investor Scenarios
 
-Most free Indian portfolio trackers only plot end-of-day flat line graphs and ask for CDSL CAS statements or broker OAuth logins. HoldingsView is engineered for active visual tracking without sacrificing privacy:
-
-| Feature | HoldingsView | Basic Line-Chart Trackers |
-| :--- | :--- | :--- |
-| **Combined Portfolio Candlestick Chart** | **Yes** — Live OHLC candlesticks for total portfolio **Value in INR** and **P&L** across **9 timeframes (`1m` to `1M`)** | Flat daily line chart only; no intraday or OHLC candlestick view |
-| **Individual Stock Candlestick Charts** | **Yes** — Click any NSE/BSE stock, Gold ETF, Silver ETF, or Nifty ETF for full OHLC candlestick analysis | Often redirects to static summary cards or external chart tabs |
-| **Direct Chart Trigger Price & P&L Alerts** | **Yes** — Interactive price & P&L trigger lines right on the chart with **free browser alerts**, **ntfy.sh mobile push**, **Telegram bot**, and **custom webhooks** | Basic email/SMS thresholds or paid add-on plans only |
-| **Family ISIN Smart Merge** | **Yes** — Automatically merges matching **ISINs** across Zerodha, Groww, Flattrade, Angel One, Upstox, Dhan, and family accounts with **weighted-average buy price** | Keeps broker accounts siloed or double-counts duplicate holdings |
-| **Zero-Credential Import** | **Yes** — **Browser-local Excel/CSV import** & **AI screenshot import**; **ZERO broker passwords**, **ZERO API keys**, **NO CDSL CAS PDF** | Requires CDSL CAS PDF upload, email forwarding, or broker login |
-| **All-in-One Indian Asset Coverage** | **100+ NSE/BSE stocks**, **Gold ETFs**, **Silver ETFs**, **Nifty ETFs**, **mutual funds**, and **multiple family demat accounts** | Often splits stocks, ETFs, and mutual funds into separate dashboards |
+1. **20 Stocks in Zerodha Kite + 50 in Groww + 30 in Flattrade — One Unified View:**
+   Stop switching across three broker apps to calculate your real net worth or day's gain. Upload your Excel/CSV exports (parsed locally in your browser) or up to 20 broker holdings screenshots and view all 100 holdings together in one sortable table and one combined chart.
+2. **Husband & Wife (or Dual Broker) Demat Accounts — True Weighted-Average Buy Price by ISIN:**
+   If you hold the same stock in both Zerodha and Groww—or across husband, wife, and parent demat accounts—HoldingsView matches identical ISINs automatically, computes the exact weighted-average buy price across accounts, and still lets you inspect per-broker quantity and P&L splits in one tap.
+3. **All-in-One Asset Tracking (`GOLDBEES` / `SILVERBEES` / `NIFTYBEES` + Mutual Funds + NSE/BSE Equities):**
+   Many investors split equity picks, Gold ETFs (`GOLDBEES`), Silver ETFs (`SILVERBEES`), Nifty index ETFs (`NIFTYBEES`), and mutual funds across different apps. HoldingsView tracks all of them side by side with combined allocation, day's P&L, and total P&L.
+4. **15-Minute Background Market-Hours Alerts When Your Phone Screen Is Locked:**
+   Place horizontal trigger lines right on your stock chart or combined portfolio Value/P&L chart. During Indian market hours (Monday–Friday, 09:00–15:45 IST), alerts are checked in the background every 15 minutes and delivered to `ntfy.sh` mobile push (even with your phone locked), Telegram bot, or a custom webhook.
 
 ---
 
-## Supported Indian Brokers & Asset Classes
+## Comparison: Line-Chart Trackers vs. Watchlist Apps vs. HoldingsView
 
-- **Brokers Supported (Excel / CSV / Screenshot Import):** Zerodha (Kite), Groww, Flattrade, Angel One, Upstox, Dhan, plus any standard Indian demat Excel/CSV export.
-- **Asset Classes:** NSE & BSE Stocks, Gold ETFs (e.g., GoldBees), Silver ETFs, Nifty 50 / Index ETFs, and Indian Mutual Funds.
-- **Multi-Account & Family Tracking:** Organize separate portfolios for yourself, spouse, parents, or HUF/family demat accounts and inspect them individually or combined in one click.
-
----
-
-## Frequently Asked Questions (FAQ)
-
-### 1. Can I view Zerodha, Groww, and Flattrade/Angel One holdings together on one Candlestick Chart?
-Yes. HoldingsView lets you import holdings from Zerodha, Groww, Flattrade, Angel One, Upstox, and Dhan into one unified portfolio. Duplicate stocks or ETFs across brokers are automatically combined via **Family ISIN Smart Merge** using an accurate weighted-average buy price, and your entire multi-broker portfolio is plotted on a single **Combined Portfolio Candlestick Chart** (Value in INR and P&L across 9 timeframes from `1m` to `1M`).
-
-### 2. How is HoldingsView different from basic line-chart portfolio trackers or using a separate TradingView watchlist?
-Basic portfolio trackers only draw simple daily line charts that hide intraday highs, lows, opens, and closes, while a standard TradingView watchlist only shows individual stock prices—not your actual combined rupee portfolio value or net P&L based on your exact quantities and buy prices. HoldingsView bridges both worlds: you get **Combined Portfolio Candlestick Charts**, **Individual Stock Candlestick Charts**, and **Direct Chart Trigger Price/P&L Alerts** tied directly to your real holdings.
-
-### 3. Do I need to share broker passwords, API keys, or CDSL CAS PDFs?
-No. HoldingsView operates with **ZERO broker passwords**, **ZERO API keys**, and **NO CDSL CAS PDF** required. Your Excel/CSV holdings files are parsed **browser-locally** right on your device, or you can use **AI screenshot import** to quickly capture holdings from broker app screenshots—keeping your broker credentials completely private.
-
-### 4. Can I set price alerts and P&L trigger lines directly on my holdings chart?
-Yes. You can place interactive **price alerts** and **portfolio P&L trigger lines** directly on your holdings chart. When a target price or profit/loss milestone is hit, receive instant notifications via **free browser alerts**, **ntfy.sh mobile push notifications**, **Telegram bot**, or a **custom webhook**.
-
-### 5. Can I track Gold ETFs, Silver ETFs, mutual funds, and family demat accounts together for free?
-Yes. HoldingsView is completely free for tracking **100+ NSE/BSE stocks**, **Gold ETFs**, **Silver ETFs**, **Nifty ETFs**, **mutual funds**, and **multiple family demat accounts** in one consolidated view—with individual account filtering as well as combined family totals and candlestick charts.
+| Capability | Basic Line-Chart Portfolio Trackers | Separate Charting / Watchlist Apps | HoldingsView |
+| :--- | :--- | :--- | :--- |
+| **Combined Portfolio Chart** | Flat daily line graph only | Not supported (watches individual tickers only) | **Live 9-timeframe OHLC Candlestick Chart (`1m`–`1M`)** in **Value (INR)** & **P&L** |
+| **Individual Stock Candlestick Charts** | Limited summary view or external link | Available, but disconnected from your actual buy price & qty | **Built-in OHLC candlesticks** tied directly to your holdings & average cost |
+| **Multi-Broker & Family ISIN Merge** | Siloed views or duplicate rows | Manual watchlist lists without real share quantities | **Family ISIN Smart Merge** with true **weighted-average buy price** & broker splits |
+| **Credentials & Onboarding** | Often requires CDSL/NSDL CAS PDF, PAN, or broker OAuth login | Manual ticker entry | **Zero passwords, zero API keys, zero PAN, no CDSL/NSDL CAS PDF** (local Excel/CSV + up to 20 AI screenshots) |
+| **Price & Portfolio P&L Alerts** | Basic delayed email alerts or paid tiers | Ticker-only price alerts (no combined portfolio P&L triggers) | **Direct chart trigger lines** for stock price, portfolio Value & P&L; **15-min background alerts** via browser, `ntfy.sh`, Telegram & webhook |
+| **Indian ETFs + Mutual Funds + Equities** | Often separates stocks and mutual funds | Equity tickers mainly | **NSE/BSE stocks, Gold/Silver/Nifty ETFs & mutual funds** together |
 
 ---
 
-## Investor Guides
+## Frequently Asked Questions (Everyday Investor FAQ)
 
-Explore step-by-step guides on getting the most out of HoldingsView:
+### 1. Do I need to enter my PAN, broker login password, API key, or upload a CDSL/NSDL CAS PDF?
+No. HoldingsView never asks for your PAN, broker passwords, TOTP, API keys, or CDSL/NSDL CAS PDFs. You can import holdings using browser-local Excel/CSV files, quick table paste, or AI screenshot import.
 
-1. [**View All Broker Holdings in One Place — Merge Zerodha, Groww & Dhan**](https://holdingsview.pages.dev/guides/merge-zerodha-groww-holdings)
-2. [**Combined Multi-Broker Candlestick Chart & Direct Chart Price Alerts**](https://holdingsview.pages.dev/guides/holdings-candlestick-chart)
-3. [**Gold ETF, Silver ETF, Stock & Mutual Fund Merged Tracker**](https://holdingsview.pages.dev/guides/gold-etf-stocks-mutual-funds-tracker)
-4. [**Free Family Demat Portfolio Tracker (India) — All Family P&L & Chart**](https://holdingsview.pages.dev/guides/family-demat-portfolio-tracker)
-5. [**Track Holdings Without Broker Login, API Keys or CDSL CAS PDF**](https://holdingsview.pages.dev/guides/track-holdings-without-broker-login)
+### 2. How do Excel/CSV and screenshot uploads work?
+Export your holdings Excel (`.xlsx`/`.xls`) or `.csv` file from Zerodha Kite, Groww, Flattrade, Angel One, Upstox, or Dhan—it is parsed locally inside your browser without uploading raw spreadsheets. Prefer mobile? Upload up to **20 holdings screenshots** at once; rows are extracted ephemerally in memory without storing your images.
+
+### 3. Can I see my combined Zerodha, Groww, and Flattrade portfolio on a Candlestick Chart instead of a simple line chart?
+Yes. HoldingsView renders live **9-timeframe OHLC Candlestick Charts (`1m`, `5m`, `15m`, `30m`, `1H`, `4H`, `1D`, `1W`, `1M`)** for your entire merged family portfolio, any individual broker account, custom basket, or single stock—with a 1-tap toggle between **Value (INR)** and **P&L (INR)**.
+
+### 4. Can I set stock price alerts, combined portfolio value triggers, and P&L trigger lines directly on the chart?
+Yes. Move or hold the chart crosshair at your target price, portfolio value, or P&L milestone and tap `Alert Above` or `Alert Below` once. Alerts are checked every **15 minutes during Indian market hours (Mon–Fri, 09:00–15:45 IST)** and notify you via browser/PWA, `ntfy.sh` mobile push (even when your phone screen is locked), Telegram bot, or webhook.
+
+### 5. What happens if I hold the same stock across two brokers or in my spouse's demat account?
+HoldingsView uses **Family ISIN Smart Merge** to combine identical stocks and ETFs across brokers and family profiles into one weighted-average buy price and net P&L, while keeping each broker/account split visible in one tap.
+
+### 6. Is HoldingsView available in Indian regional languages?
+Yes. HoldingsView provides dedicated overview pages in **9 languages**: English, Hindi, Tamil, Telugu, Kannada, Malayalam, Marathi, Gujarati, and Bengali.
 
 ---
 
-## Available in 9 Indian Languages
+## Multilingual Voice-Search Summary (தமிழ் & हिन्दी / Hinglish)
 
-Read about HoldingsView in your preferred language:
+- **தமிழ் (Tamil):** Zerodha Kite, Groww, Flattrade, Angel One, Upstox, Dhan என பல புரோக்கர் மற்றும் குடும்ப Demat ஹோல்டிங்ஸ்களை **PAN, Broker Password, API Key அல்லது CDSL CAS PDF இல்லாமலேயே** ஒரே இடத்தில் பார்க்கலாம். Excel/CSV அல்லது 20 screenshots மூலம் சேர்த்து, **Combined Candlestick Chart (1m–1M)** மற்றும் சார்ட்டிலேயே **Price / P&L Alert** (மொபைல் push `ntfy.sh`, Telegram) இலவசமாகப் பெறலாம்.
+- **हिन्दी / Hinglish (Hindi):** Bina broker login password, API key, PAN ya CDSL/NSDL CAS PDF ke apne Zerodha Kite, Groww, Flattrade, Angel One, Upstox aur Dhan holdings (aur family demat accounts) ko ek jagah jodein. Browser-local Excel/CSV ya 20 tak holdings screenshots upload karein, combined **9-timeframe Candlestick Chart (Value ₹ & P&L)** dekhein, aur phone lock hone par bhi har 15 minute market hours mein free `ntfy.sh` push ya Telegram price/P&L alerts paayein.
 
-- **English:** [https://holdingsview.pages.dev/about](https://holdingsview.pages.dev/about)
+---
+
+## Companion Docs, Live Guides & Language Editions
+
+### Deep-Dive Docs (in this Repository)
+- [How to Merge Multi-Broker Holdings & Calculate True Weighted-Average Buy Price](docs/merge-multi-broker-average-price.md)
+- [Combined Multi-Broker Portfolio Candlestick Charts in India (1m–1M)](docs/portfolio-candlestick-chart-india.md)
+- [Free Direct-Chart Stock Price & Portfolio P&L Alerts in India](docs/free-stock-price-alerts-india.md)
+
+### Live Interactive Guides on HoldingsView
+- [All Guides Hub](https://holdingsview.pages.dev/guides/)
+- [View All Broker Holdings in One Place — Merge Zerodha, Groww & Dhan](https://holdingsview.pages.dev/guides/merge-zerodha-groww-holdings)
+- [Combined Multi-Broker Candlestick Chart & Direct Chart Price Alerts](https://holdingsview.pages.dev/guides/holdings-candlestick-chart)
+- [Gold ETF, Silver ETF, Stock & Mutual Fund Merged Tracker](https://holdingsview.pages.dev/guides/gold-etf-stocks-mutual-funds-tracker)
+- [Free Family Demat Portfolio Tracker (India) — All Family P&L & Chart](https://holdingsview.pages.dev/guides/family-demat-portfolio-tracker)
+- [Track Holdings Without Broker Login, API Keys or CDSL CAS PDF](https://holdingsview.pages.dev/guides/track-holdings-without-broker-login)
+
+### 9 Language Editions
+- **English:** [https://holdingsview.pages.dev/](https://holdingsview.pages.dev/) ([About](https://holdingsview.pages.dev/about))
 - **हिन्दी (Hindi):** [https://holdingsview.pages.dev/about/hi](https://holdingsview.pages.dev/about/hi)
 - **தமிழ் (Tamil):** [https://holdingsview.pages.dev/about/ta](https://holdingsview.pages.dev/about/ta)
 - **తెలుగు (Telugu):** [https://holdingsview.pages.dev/about/te](https://holdingsview.pages.dev/about/te)
@@ -117,4 +128,4 @@ Read about HoldingsView in your preferred language:
 
 ## Disclaimer
 
-> **Non-SEBI Disclaimer:** HoldingsView is strictly a read-only personal portfolio tracking and charting tool provided for informational and reference purposes only. It is **not** a SEBI-registered investment advisor, broker, or trading platform, and nothing displayed in HoldingsView constitutes investment, financial, tax, or legal advice. Always verify holdings and prices against official broker statements and exchange feeds before making any financial decision.
+> **Non-SEBI Disclaimer:** HoldingsView is strictly a read-only personal portfolio tracking, visualization, and alert tool provided for informational and reference purposes only. It is **not** a SEBI-registered investment advisor, research analyst, broker, or trading platform, and nothing displayed constitutes investment, financial, tax, or legal advice. Always verify holdings, average prices, and market quotes against official broker statements and exchange records before making financial decisions.
