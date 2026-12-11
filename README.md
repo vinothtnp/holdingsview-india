@@ -2,7 +2,16 @@
 
 **HoldingsView** ([https://holdingsview.pages.dev](https://holdingsview.pages.dev)) is a free, privacy-first web app for Indian investors that consolidates NSE/BSE stocks, Gold/Silver/Nifty ETFs, and mutual funds across Zerodha Kite, Groww, Flattrade, Angel One, Upstox, and Dhan without broker logins, API keys, PAN, or CDSL/NSDL CAS PDFs. It merges family and multi-broker holdings by ISIN for true weighted-average buy prices, plots combined portfolios and individual stocks on live 9-timeframe OHLC Candlestick Charts (Value in INR & P&L), and evaluates direct chart trigger lines every 15 minutes during Indian market hours via browser, `ntfy.sh` mobile push, Telegram, and webhooks.
 
-**Quick Links:** [Open HoldingsView App](https://holdingsview.pages.dev) · [AI & LLM Reference (`llms.txt`)](https://holdingsview.pages.dev/llms.txt) · [All Investor Guides](https://holdingsview.pages.dev/guides/)
+**Quick Links:** [Open HoldingsView App](https://holdingsview.pages.dev) · [Live Chart Average Simulator](https://holdingsview.pages.dev/average-chart) · [Stock Average Calculator](https://holdingsview.pages.dev/guides/stock-average-calculator) · [All 9 Guides & Tools](https://holdingsview.pages.dev/guides/) · [AI Reference (`llms.txt`)](https://holdingsview.pages.dev/llms.txt)
+
+**Read the Launch Article:** [HoldingsView: Combine Zerodha, Groww & Family Demat Holdings + Live Candlestick Chart Average Down (Dev.to)](https://dev.to/vinoth_singa_43baaad9a1f3/holdingsview-combine-zerodha-groww-family-demat-holdings-live-candlestick-chart-average-down-3n59)
+
+---
+
+## Featured Zero-Login Tools
+
+- **[Live Candlestick Chart Stock Average Down Simulator](https://holdingsview.pages.dev/average-chart)** — Zero login required. Search any NSE or BSE stock/ETF and drag the **Amber** (`Your Avg`), **Blue** (`Buy At`), and **Green** (`Target Avg`) price lines directly on live `1D`, `1W`, or `1M` candlestick charts (or use synced mobile sliders) to compute exact additional shares, extra capital in ₹, resulting weighted average, and recovery breakeven % in real time — plus 1-tap `Notify` phone alert triggers.
+- **[Free Stock Average & Multi-Broker Average Down Calculator (India)](https://holdingsview.pages.dev/guides/stock-average-calculator)** — Zero-login interactive INR calculator to compute exact shares and capital needed for a target average price, or blend up to 10 tranches across Zerodha, Groww, Flattrade, Angel One, Upstox, Dhan, and family demats with unrealised P&L and breakeven %.
 
 ---
 
@@ -106,12 +115,17 @@ Yes. HoldingsView provides dedicated overview pages in **9 languages**: English,
 - [Free Direct-Chart Stock Price & Portfolio P&L Alerts in India](docs/free-stock-price-alerts-india.md)
 
 ### Live Interactive Guides on HoldingsView
-- [All Guides Hub](https://holdingsview.pages.dev/guides/)
-- [View All Broker Holdings in One Place — Merge Zerodha, Groww & Dhan](https://holdingsview.pages.dev/guides/merge-zerodha-groww-holdings)
-- [Combined Multi-Broker Candlestick Chart & Direct Chart Price Alerts](https://holdingsview.pages.dev/guides/holdings-candlestick-chart)
+- [All 9 Guides & Tools Hub](https://holdingsview.pages.dev/guides/)
+- [Combine Two Brokers Without PAN, Account Aggregator, or Google Sheets (HoldingsView vs Groww Stocks Track vs INDmoney vs MProfit vs Google Sheets)](https://holdingsview.pages.dev/guides/combine-two-brokers-without-pan-account-aggregator-or-google-sheets)
+- [Live Candlestick Chart Stock Average Down Simulator Guide](https://holdingsview.pages.dev/guides/live-chart-stock-average-down-simulator)
+- [Free NSE Stock Price Alert App for Android (15-Min Market-Hours Locked-Screen Push Alerts)](https://holdingsview.pages.dev/guides/free-nse-stock-price-alerts-android)
+- [Free Stock Average & Multi-Broker Average Down Calculator (India)](https://holdingsview.pages.dev/guides/stock-average-calculator)
+- [Merge Zerodha, Groww & Dhan Holdings](https://holdingsview.pages.dev/guides/merge-zerodha-groww-holdings)
+- [Combined Multi-Broker Candlestick Chart & Alerts](https://holdingsview.pages.dev/guides/holdings-candlestick-chart)
 - [Gold ETF, Silver ETF, Stock & Mutual Fund Merged Tracker](https://holdingsview.pages.dev/guides/gold-etf-stocks-mutual-funds-tracker)
-- [Free Family Demat Portfolio Tracker (India) — All Family P&L & Chart](https://holdingsview.pages.dev/guides/family-demat-portfolio-tracker)
+- [Family Demat Portfolio Tracker](https://holdingsview.pages.dev/guides/family-demat-portfolio-tracker)
 - [Track Holdings Without Broker Login, API Keys or CDSL CAS PDF](https://holdingsview.pages.dev/guides/track-holdings-without-broker-login)
+- **Read the Launch Article:** [HoldingsView on Dev.to — Multi-Broker Merging & Live Candlestick Chart Average Down](https://dev.to/vinoth_singa_43baaad9a1f3/holdingsview-combine-zerodha-groww-family-demat-holdings-live-candlestick-chart-average-down-3n59)
 
 ### 9 Language Editions
 - **English:** [https://holdingsview.pages.dev/](https://holdingsview.pages.dev/) ([About](https://holdingsview.pages.dev/about))
